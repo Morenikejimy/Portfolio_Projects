@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-database.js"></script>
+
+    <title>QuestDeV</title>
+</head>
+<body>
+    <header> 
+    <!-- Home Section -->
+     <div>
+        <h1> About QuestDev</h1>
+        <p>Q&A Comfort reached gay perhaps chamber his six detract besides add. Moonlight newspaper up its enjoyment agreeable depending.</p>
+        <img src="logo.png" alt="QuestDev Logo" width="100" height="100">
+       <button id="search-button">Ask a question</button>
+        <!-- Searchbar -->
+     <input type ="text" id="search-bar" placeholder="Search for questions...">
+    </header>
+</div>
+
+<main>
+<div>   
+     <!-- Question input form  -->
+     <h2> Stuck with a Question? get the Answer</h2>
+     <form id="question-form">
+        <label for="question"> Add your question</label>
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="text" id="question" placeholder= "Add your question here" required>
+        <input type="text" id="title" placeholder="Add a title" required>
+        <!-- Category list -->
+         <select id="category" required>
+            <option value="" disabled selected>Select Category</option>
+            <option value="frontend-development">Frontend-development</option>
+            <option value="backend-development">Backend-development</option>
+            <option value="health">Health</option>
+            <option value="ai-and-development">AI and development</option>
+            <option value="technology">Technology</option>
+        </select>
+        <button type="submit" id="submit-question">post</button>
+     </form>
+     </div> 
+
+     <div id="questions-container">
+        <!-- Questions will be dynamically added here -->
+        <h2>All Questions</h2>
+       <ul id="questions-list">
+           <li>What is the capital of France?
+            <button class="view-answer-button">View Answers</button>
+            <button class="Answer-button" style="display:none;">Answer</button>
+           </li>
+
+           <li>How does photosynthesis work?
+            <button class="view-answer-button">View Answers</button>
+            <button class="Answer-button" style="display:none;">Answer</button>
+           </li>
+           <li>What are the benefits of regular exercise?
+            <button class="view-answer-button">View Answers</button>
+            <button class="Answer-button" style="display:none;">Answer</button>
+           </li>
+           <li>Can you explain the theory of relativity?
+            <button class="view-answer-button">View Answers</button>
+            <button class="Answer-button" style="display:none;">Answer</button>
+           </li>
+           <li>What are the main causes of climate change?
+            <button class="view-answer-button">View Answers</button>
+            <button class="Answer-button" style="display:none;">Answer</button>
+           </li>
+       </ul>
+        </div>
+
+        <!--ONLINE USERS  -->
+        <div>
+        <h2> Online Users</h2>
+        <ul id="online-users-list">
+        <li> 
+        <img scr=" profile.jpg" alt="" class="user-avatar">
+        <span> John Emmanuael </span>
+        </li>    
+        </ul>
+
+        
+        </div>
+
+       
+    <!-- Questions Catergories -->
+            <div id="categories-container"></div>
+            <h2>Question Categories</h2>
+            <ul>
+                <li>
+                    <strong>Frontend-development</strong>
+                    <img src="frontend.png" alt="Frontend" width="20" height="20">
+                    <h3> Total number of Questions</h3>
+                    <p>25</p>
+                    <button data-category="frontend-development">View Questions</button>
+                </li>
+
+                <li>
+                    <strong>Backend-development</strong>
+                    <img src="backend.png" alt="Backend" width="20" height="20">
+                    <h3> Total number of Questions</h3>
+                    <p>30</p>
+                    <button data-category="backend-development">View Questions</button>
+                </li>
+                <li>
+                    <strong>Health</strong>
+                    <img src="health.png" alt="Health" width="20" height="20">
+                    <h3> Total number of Questions</h3>
+                    <p>20</p>
+                    <button data-category="health">View Questions</button>
+
+                </li>
+                <li>
+                    <strong>AI and development</strong>
+                    <img src="ai.png" alt="AI and development" width="20" height="20">
+                    <h3> Total number of Questions</h3>
+                    <p>15</p>
+                    <button data-category="ai-and-development">View Questions</button>
+                </li>
+                <li>
+                    <strong>Javascript project</strong>
+                    <img src="technology.png" alt="Technology" width="20" height="20">
+                    <h3> Total number of Questions</h3>
+                    <p>10</p>
+                    <button data-category="javascript-project">View Questions</button>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Categories Posts -->
+         <div>
+         <h2> Technology </h2>
+         <h3> Total number of post</h3>
+         </div>
+         </main>
+<footer >
+    <p>&copy; 2024 QuestDeV. All rights reserved.</p>
+</footer>
+
+ <script src="main.js"></script>
+<script src="https://www.gstatic.com/firebasejs/11.0.1/firebase-database.js"></script>
+<script src="firebase-config.js"></script>
+
+
+</body>
+
+</html>
