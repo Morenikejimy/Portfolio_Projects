@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: white
+}
+h1 {
+    margin-bottom: 20px;
+    text-align: center;
+
+}
+.Gird {
+    background-color: #FAF9F6;
+    box-shadow: 10px 10px lightblue;
+    padding: 25px 50px 75px 100px;
+}
+.status {
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 4px;
+  color: white;
+  user-select: none;
+}
+
+.absent {
+  background-color: red;
+}
+
+.present {
+  background-color: green;
+}

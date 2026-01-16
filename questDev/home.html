@@ -1,0 +1,152 @@
+<!-- Home feed, ask button, browse by topics -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/src/style.css">
+    <title>QuestDev Home</title>
+</head>
+
+<body>
+  <!-- Navbar -->
+<nav>
+  <img src="src/assests/questDevlogo.png" alt="">
+  <a href="home.html">Home</a>
+  <button id="ask-btn">Ask Question</button>
+  <button id="topics-btn">Topics</button>
+  <div id="topics-menu" style="display:none;">
+    <ul id="topics-list">
+      <li data-topic="javascript">JavaScript</li>
+      <li data-topic="tailwindcss">TailwindCSS</li>
+      <li data-topic="react">React</li>
+      <li data-topic="angular">Angular</li>
+      <li data-topic="vue">Vue</li>
+      <li data-topic="python">Python</li>
+      <li data-topic="php">PHP</li>
+      <li data-topic="nodejs">Node.js</li>
+    </ul>
+  </div>
+  <span id="current-user"></span>
+  <button id="logout-btn">Logout</button>
+</nav>
+
+
+<!-- MAIN CONTENT -->
+<main>
+   
+    <h3 class="text-xl font-semibold mt-2">
+        Code. Ask. Answer. Learn. Connect.
+    </h3>
+
+    <p class="mt-4 text-gray-700 leading-relaxed">
+        Join a community where developers help each other solve real problems —
+        fast, precise, and smart.
+    </p>
+
+    <p class="mt-2 text-gray-700 leading-relaxed">
+        Whether you’re debugging, learning a new framework, or sharing your knowledge,
+        this is the place to ask questions, give answers, and grow as a developer.
+        No fluff. Just real code, real solutions.
+    </p>
+
+
+<!-- ASK QUESTION MODAL -->
+<div id="ask-modal" style="display:none;">
+  <h2>Ask a Question</h2>
+  <button id="close-ask-modal">X</button>
+  <form id="ask-form">
+    <label>Select Topic:</label>
+    <select id="question-topic" required>
+      <option value="">-- Choose a topic --</option>
+      <option value="javascript">JavaScript</option>
+      <option value="tailwindcss">TailwindCSS</option>
+      <option value="react">React</option>
+      <option value="angular">Angular</option>
+      <option value="vue">Vue</option>
+      <option value="python">Python</option>
+      <option value="php">PHP</option>
+      <option value="nodejs">Node.js</option>
+    </select>
+    <label>Question:</label>
+    <textarea id="question-body" required></textarea>
+    <label>Upload up to 3 images (6MB each):</label>
+    <input id="image-input" type="file" accept="image/*" multiple>
+    <label>Upload 1 video (10MB max):</label>
+    <input id="video-input" type="file" accept="video/*">
+    <button type="submit">Submit Question</button>
+  </form>
+</div>
+
+<!-- QUESTIONS FEED -->
+<div id="questions-feed">
+  <!-- Questions will appear here in realtime -->
+</div>
+
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

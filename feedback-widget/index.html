@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Widget</title>
+</head>
+<body>
+
+   <!-- FEEDBACK FORM-->
+  
+  <div class="feedback-form">
+    <h3>Send Feedback</h3>
+    <textarea id="feedback-text" placeholder="Write your feedback..." rows="4"></textarea>
+    <div class="popup-actions">
+      <button id="submit-feedback" class="submit-btn">Submit</button>
+    </div>
+  </div>
+
+</div>
+
+
+>
+
+  <!-- ADMIN PAGE -->
+   <div id="">
+  <h2>All Feedback</h2>
+  <ul id="feedbackList"></ul>
+
+   </div>
+
+      <!-- Floating Feedback Button -->
+  <button id="feedback-btn">💬 Feedback</button>
+
+  <script type="module" src="./src/main.js"></script>
+  <script type="module" src="./src/firebase-config.js"></script>
+   <script type="module" src="./src/admin.js"></script>
+  <script type="module" src="/firebase-functions.js"></script>
+
+</body>
+</html>

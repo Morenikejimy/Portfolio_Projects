@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Question Detail</title>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <a href="home.html">Home</a>
+        <span id="current-user"></span>
+        <button id="logout-btn">Logout</button>
+    </nav>
+
+    <h2>Question Detail</h2>
+
+    <!-- QUESTION DISPLAY -->
+    <div id="question-container"></div>
+
+    <hr>
+
+    <h3>Answers</h3>
+    <div id="answers-container"></div>
+
+    <hr>
+
+    <h3>Your Answer</h3>
+
+    <form id="answer-form">
+
+        <textarea id="answer-body" placeholder="Type your answer..." required></textarea>
+
+        <br>
+
+        <label>Upload up to 3 images</label>
+        <input id="answer-images" type="file" accept="image/*" multiple>
+
+        <br>
+
+        <label>Upload 1 video (max 10MB)</label>
+        <input id="answer-video" type="file" accept="video/*">
+
+        <br><br>
+
+        <button type="submit">Submit Answer</button>
+    </form>
+
+    <script type="module" src="src/question.js"></script>
+
+</body>
+</html>
